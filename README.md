@@ -4,11 +4,11 @@
 
 **Website diagnostics, practical guidance and verification**
 
-AI-powered SEO intelligence
+Website Intelligence & Guided Optimization Platform
 
 </div>
 
-COPLIT is my software product project connecting website diagnostics with guided corrections and independent verification. In recorded local audit #58, corrections to missing H1 headings and meta descriptions were rechecked, both findings were marked fixed, and the workflow advanced to the next finding.
+COPLIT is my software product project designed to combine deterministic website analysis, contextual AI guidance and evidence-based verification. Live Gemini integration and end-to-end retrieval grounding remain to be validated. In recorded local audit #58, corrections to missing H1 headings and meta descriptions were rechecked, both findings were marked fixed, and the workflow advanced to the next finding.
 
 My contribution spans product requirements, system responsibilities, AI-assisted implementation coordination, technical investigation and validation review.
 
