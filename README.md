@@ -2,13 +2,11 @@
 
 # COPLIT
 
-**Website diagnostics, practical guidance and verification**
-
-Website Intelligence & Guided Optimization Platform
+**Website Intelligence & Guided Optimization Platform**
 
 </div>
 
-COPLIT is my software product project designed to combine deterministic website analysis, contextual AI guidance and evidence-based verification. Live Gemini integration and end-to-end retrieval grounding remain to be validated. In recorded local audit #58, corrections to missing H1 headings and meta descriptions were rechecked, both findings were marked fixed, and the workflow advanced to the next finding.
+COPLIT is my software product project designed to combine deterministic website analysis, contextual AI guidance and evidence-based verification. In a recorded local audit, corrections to missing H1 headings and meta descriptions were rechecked, both findings were marked fixed, and the workflow advanced to the next finding.
 
 My contribution spans product requirements, system responsibilities, AI-assisted implementation coordination, technical investigation and validation review.
 
@@ -21,9 +19,9 @@ My contribution spans product requirements, system responsibilities, AI-assisted
 | [Product Support / Technical Support](roles/product-support.md) | Reproduce a symptom, inspect evidence, explain next steps and escalate clearly |
 | [Product Operations Associate](roles/product-operations.md) | Workflow clarity, state continuity, operational definitions and handoffs |
 | [Junior Software / Graduate Engineer](roles/junior-software-engineer.md) | Executable code, boundary reasoning, tests and technical explanation |
-| [Applied AI Applications — conditional target](roles/applied-ai.md) | Grounding design, retrieval boundaries and evaluation discipline |
+| [Applied AI — System Design & Evidence Grounding](roles/applied-ai.md) | Grounding design, retrieval boundaries and evaluation discipline |
 
-These are perspectives on the same project, not claims of previous employment in each role. [Evidence index](EVIDENCE-INDEX.md) distinguishes recorded local execution, simulated checks, design decisions and new review-time tests.
+These case studies present different capabilities demonstrated through my personal project. [Evidence index](EVIDENCE-INDEX.md) distinguishes recorded local execution, simulated checks, design decisions and new review-time tests.
 
 
 ## Product experience
@@ -65,7 +63,7 @@ I define product requirements and system responsibilities, coordinate AI-assiste
 - Verification checks observable conditions rather than accepting a claim that a fix worked.
 - Website and account boundaries are required for access to stored information.
 
-The portfolio documents product decisions, architecture and recorded engineering work. Application source is private. Detailed implementation and validation boundaries are described in the linked documents.
+The portfolio documents product decisions, architecture and recorded engineering work. Application source is private. Live Gemini integration and end-to-end retrieval grounding remain to be validated. See the [validation documentation](VALIDATION-AND-LIMITATIONS.md). For executable TypeScript code, see my separate [Tiny Stack Virtual Machine](https://github.com/aravind9154/tiny-stack-virtual-machine).
 
 ---
 **Next:** [Product research & design](PRODUCT-CASE-STUDY.md) · [Portfolio home](README.md) · [Professional profile](https://github.com/aravind9154)
