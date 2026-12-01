@@ -53,7 +53,7 @@ flowchart TD
  G --> I[Next finding]
 ```
 
-In local audit #58, missing H1 and missing meta description findings were recorded as fixed after corrections and reinspection. The workflow then advanced to the next finding. The example demonstrates a local workflow, not universal verification coverage. Missing H1 and missing meta description are documented supported examples.
+In a recorded local audit, missing H1 and missing meta description findings were recorded as fixed after corrections and reinspection. The workflow then advanced to the next finding. The example demonstrates a local workflow, not universal verification coverage. Missing H1 and missing meta description are documented supported examples.
 
 ## 4. Answering from actual website information
 
@@ -64,7 +64,7 @@ Generic answers may be plausible but unsupported. The design separates authorita
 | Investigation | Change or decision | Recorded outcome | Test scope |
 |---|---|---|---|
 | Request deadlines | Propagate time budgets through services and persistence | Deadline handoff, connection waiting, rollback and API contracts passed offline | Simulated behavior and code inspection |
-| Website correction | Reinspect supported conditions independently | Local audit #58 recorded two verified findings and next-finding progression | Recorded local audit |
+| Website correction | Reinspect supported conditions independently | A recorded local audit documented two verified findings and next-finding progression | Recorded local audit |
 | Conversational understanding | Keep interpretation within website context | Recorded interpretation checks passed | Conversational component checks |
 
 These summaries are based on recorded development work. They are not substitutes for original logs.
