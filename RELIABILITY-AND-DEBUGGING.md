@@ -1,6 +1,6 @@
 # Reliability and debugging: request deadlines across COPLIT
 
-> **Evidence standard:** This case study distinguishes recorded source changes and offline acceptance from live integrated runtime behavior. COPLIT remains in development; this document does not claim production reliability.
+> **Evidence standard:** This case study distinguishes recorded source changes and offline acceptance from live integrated runtime behavior. 
 
 ## The problem
 
@@ -23,7 +23,7 @@ This is a description of the recorded engineering approach, not a reproduction o
 
 ## The recorded strengthening work
 
-The P11 offline acceptance set covered six reliability patches:
+The recorded offline validation covered six reliability changes:
 
 | Area | Purpose |
 | --- | --- |
@@ -38,7 +38,7 @@ These changes address different parts of the same reliability concern. A correct
 
 ## What the offline checks established
 
-The recorded P11 acceptance results were:
+The recorded offline results were:
 
 | Check type | Result | What it supports |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ The offline results alone do not establish:
 - Database persistence, recovery and restoration behavior in the integrated development runtime.
 - Performance, availability or resilience under production traffic.
 
-The recorded next phase was safe local service identification and runtime acceptance, with no assumption that a listening port belongs to COPLIT until verified.
+The next validation milestone is integrated runtime testing.
 
 ## A practical debugging model
 
