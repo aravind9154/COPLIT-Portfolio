@@ -1,24 +1,24 @@
-# Associate Product Manager: COPLIT evidence
+# Product Management — Guided Resolution
 
 Problem framing, requirements, priorities and product judgment.
 
-I work as a Product Builder across software systems and applied AI. This page explains how my personal product work relates to this role; it does not claim that I have held this job.
+A focused case study from my personal COPLIT project.
 
-## The decision a reviewer can assess
+## Problem, contribution and outcome
 
 **Problem:** The central question was what a website owner should do after receiving an audit. Existing tools already offer diagnosis and recommendations; COPLIT’s design focus was a continuous guided resolution workflow.
 
-**My contribution:** A recommendation is useful, but it does not establish that a user’s correction worked. I made independent verification a separate product responsibility. My documented contribution spans requirements, product and system decisions, AI-assisted implementation coordination, investigation and review of validation results. Code generation was AI-assisted; no claim of unaided authorship is made.
+**My contribution:** A recommendation is useful, but it does not establish that a user’s correction worked. I made independent verification a separate product responsibility.
 
-**Recorded result:** Local audit #58 recorded two supported corrections verified as fixed and progression to the next finding. This demonstrates a bounded workflow outcome, not adoption or customer value.
+**Recorded result:** A recorded local audit recorded two supported corrections verified as fixed and progression to the next finding. This demonstrates a bounded workflow outcome, not adoption or customer value.
 
-## Requirement to evidence
+## Capabilities demonstrated
 
-| Requirement | COPLIT work | Evidence | What a reviewer can ask |
-|---|---|---|---|
-| Product definition and strategy | Connect the problem to a bounded decision | Product and engineering records | Why this decision, and what alternative did you reject? |
-| Validation | Check the relevant condition or contract | Local workflow or simulated checks, as labelled | What did the check establish and what did it leave open? |
-| Communication | Explain the system in terms of the user’s next decision | Portfolio narrative and linked evidence | Can you explain it without relying on the diagram? |
+| Capability | Application | Evidence |
+|---|---|---|
+| Product prioritization | Separate guidance from verified outcomes | Local correction workflow |
+| Acceptance criteria | Require fresh evidence before resolution | Verification case |
+| Product measurement | Define resolution and usability measures | Proposed metrics below |
 
 ## Worked product case: from “I fixed it” to verified progress
 
@@ -46,9 +46,9 @@ flowchart TD
 | Acceptance requirement | What the record supports |
 |---|---|
 | Success requires fresh relevant evidence | The local verification case rechecked corrected H1 and meta-description conditions |
-| Resolution changes the workflow | Audit #58 recorded both fixes and next-finding progression |
+| Resolution changes the workflow | The local correction workflow recorded both fixes and next-finding progression |
 | A failed or inconclusive check should not resolve a finding | Required behavior; a complete live failure-path acceptance record is not supplied |
-| The user should see a clear outcome | Audit #53 exposed a visible-status communication gap despite changed evidence |
+| The user should see a clear outcome | A local heading investigation exposed a visible-status communication gap despite changed evidence |
 
 ## Prioritization and sequencing
 
@@ -64,12 +64,10 @@ The documented strategy favors a small supported resolution loop before broad SE
 
 Two verified findings in one local audit are an engineering result; they are not a customer resolution-rate estimate. I would use user feedback and measured usability to test the product assumptions before claiming market validation.
 
-## Remaining selection questions
+## Further validation
 
 Customer discovery, usability feedback, collaboration with a product team and measured user outcomes are not established by this case.
 
 ## Read the underlying work
 
 [Product study](../PRODUCT-CASE-STUDY.md) · [Architecture](../ARCHITECTURE.md) · [Engineering cases](../ENGINEERING-CASE-STUDIES.md) · [Validation](../VALIDATION-AND-LIMITATIONS.md) · [Evidence index](../EVIDENCE-INDEX.md)
-
-The examples above are historical local records, documented decisions or explicitly labelled illustrative scenarios. They are not production customer incidents.
