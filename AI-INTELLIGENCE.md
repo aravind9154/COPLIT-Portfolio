@@ -14,7 +14,7 @@ An LLM can explain general SEO concepts without knowing the current state of a p
 | Gemini | Intended model provider; accessed through Google GenAI integration |
 | RAG | Retrieval-augmented generation; retrieves relevant records before generation rather than relying on model memory |
 | Embeddings | Numerical representations that can support semantic similarity search |
-| Vector knowledge store | Historical source review identifies a vector knowledge store component; current indexing and retrieval behavior require validation |
+| Vector knowledge store | Potential component for semantic retrieval; integrated behavior requires evaluation |
 | Structured retrieval | SQL lookups for authorized audit, finding and evidence records |
 | Context preparation | Select relevant evidence and conversation history within the connected website scope |
 | Conversation orchestration | Coordinate understanding, evidence, guidance and continuity |
@@ -31,7 +31,7 @@ flowchart TD
  A --> U[User]
 ```
 
-This diagram defines the AI information flow. The [validation scope](VALIDATION-AND-LIMITATIONS.md) distinguishes recorded question-interpretation checks from integrated retrieval and Gemini acceptance, which are not established by those checks.
+This diagram defines the intended AI information flow.
 
 ## Example: explaining a missing heading
 
@@ -63,7 +63,7 @@ Structured retrieval is appropriate for exact identifiers and relational evidenc
 | Older conversation conflicts with new inspection | Prefer current authoritative evidence | Website state can change |
 | User reports a correction | Invoke an independent supported check | A model's agreement is not verification |
 
-The design prioritizes answer reliability over unrestricted conversational output. These are behavioral requirements; their integrated acceptance is tracked separately.
+The design prioritizes answer reliability over unrestricted conversational output. 
 
 ## AI acceptance criteria
 
@@ -73,7 +73,7 @@ The design prioritizes answer reliability over unrestricted conversational outpu
 - Conversation history does not override newer authoritative evidence.
 - AI explanations never substitute for deterministic verification.
 
-The recorded conversational understanding component checks evaluated interpretation of user questions and all passed. The checks concern question interpretation, rather than model accuracy. [See the validation scope](VALIDATION-AND-LIMITATIONS.md).
+I evaluated conversational interpretation at the component level. Live Gemini grounding and integrated retrieval remain development objectives.
 
 
 ---
