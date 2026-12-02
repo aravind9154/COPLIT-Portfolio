@@ -1,6 +1,6 @@
 # Technical problems I worked on
 
-These investigations describe recorded development work, not production incidents.
+
 
 ## Investigation approach
 
@@ -13,7 +13,7 @@ flowchart LR
  E --> F[Record outcome and limits]
 ```
 
-I use AI assistance for code exploration and development, while focusing my review on requirements, system boundaries, proposed corrections and acceptance results. The investigation records below distinguish observed outcomes from diagnostic guidance.
+I use AI assistance for code exploration and development, while focusing my review on requirements, system boundaries, proposed corrections and acceptance results. 
 
 ## 1. Request reliability
 
@@ -29,7 +29,7 @@ flowchart LR
  F --> G[HTTP 504]
 ```
 
-I traced the request path and coordinated changes to deadline propagation, connection and transaction limits, persistence forwarding and API error mapping. The offline checks evaluated whether the changed files parsed, time budgets passed between layers, connection waiting was bounded, transactions handled timeout and rollback, persistence forwarded timeout arguments, and the API mapped deadline failures to HTTP 504. All recorded checks passed within their controlled scope. [See the detailed test results](VALIDATION-AND-LIMITATIONS.md#what-was-tested-and-what-the-results-establish). 
+I traced the request path and coordinated changes to deadline propagation, connection and transaction limits, persistence forwarding and API error mapping. The offline checks evaluated whether the changed files parsed, time budgets passed between layers, connection waiting was bounded, transactions handled timeout and rollback, persistence forwarded timeout arguments, and the API mapped deadline failures to HTTP 504.  [See the detailed test results](VALIDATION-AND-LIMITATIONS.md#what-was-tested-and-what-the-results-establish). 
 
 ### Why the correction spans multiple layers
 
@@ -37,7 +37,7 @@ A timeout at the API boundary cannot by itself stop database work. The reliabili
 
 ## 2. Streaming lifecycle
 
-SSE allows a server to send incremental events over an HTTP connection. Completion, exceptions and client disconnects require consistent cleanup. Streaming lifecycle repairs were included in the offline reliability acceptance set; the recorded checks used simulated service behavior.
+SSE allows a server to send incremental events over an HTTP connection. Completion, exceptions and client disconnects require consistent cleanup. I evaluated streaming lifecycle changes using simulated service behavior.
 
 ## 3. Checking whether a fix worked
 
@@ -53,25 +53,25 @@ flowchart TD
  G --> I[Next finding]
 ```
 
-In a recorded local audit, missing H1 and missing meta description findings were recorded as fixed after corrections and reinspection. The workflow then advanced to the next finding. The example demonstrates a local workflow, not universal verification coverage. Missing H1 and missing meta description are documented supported examples.
+In local development, I demonstrated reinspection of corrected missing headings and meta descriptions, followed by progression to the next finding.
 
 ## 4. Answering from actual website information
 
-Generic answers may be plausible but unsupported. The design separates authoritative findings from model-generated explanation, retrieves website-specific context and avoids rigid keyword-driven replies. The recorded conversational understanding component checks passed. They evaluate interpretation rather than proving end-to-end retrieval or model grounding. 
+Generic answers may be plausible but unsupported. The design separates authoritative findings from model-generated explanation, retrieves website-specific context and avoids rigid keyword-driven replies. I evaluated question interpretation at the component level; integrated model grounding is a separate development objective. 
 
 ## What these investigations demonstrate
 
-| Investigation | Change or decision | Recorded outcome | Test scope |
+| Investigation | Change or decision | Application | Evaluation method |
 |---|---|---|---|
-| Request deadlines | Propagate time budgets through services and persistence | Deadline handoff, connection waiting, rollback and API contracts passed offline | Simulated behavior and code inspection |
-| Website correction | Reinspect supported conditions independently | A recorded local audit documented two verified findings and next-finding progression | Recorded local audit |
-| Conversational understanding | Keep interpretation within website context | Recorded interpretation checks passed | Conversational component checks |
+| Request deadlines | Propagate time budgets through services and persistence | Deadline handoff, connection waiting, rollback and API contracts | Simulated behavior and code inspection |
+| Website correction | Reinspect supported conditions independently | Two verified corrections and next-finding progression | Local workflow |
+| Conversational understanding | Keep interpretation within website context | Question interpretation | Conversational component checks |
 
-These summaries are based on recorded development work. They are not substitutes for original logs.
+
 
 ## Troubleshooting guide
 
-The following is a diagnostic playbook, not a record of additional incidents.
+My diagnostic approach for common software problems:
 
 | Symptom | Investigate | Expected handling |
 |---|---|---|
