@@ -66,7 +66,7 @@ flowchart TD
  K --> L[Sign out]
 ```
 
-This diagram defines the full user journey. Authentication and workspace restoration are design requirements; their integrated acceptance is not established by the [recorded validation results](VALIDATION-AND-LIMITATIONS.md).
+This diagram defines the full user journey. Authentication and workspace restoration are part of the intended product journey.
 
 ## Example: a missing page heading
 
