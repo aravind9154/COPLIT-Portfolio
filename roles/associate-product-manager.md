@@ -18,3 +18,7 @@ I chose guided resolution over building a broad SEO toolset. In local developmen
 I would evaluate the experience through time to understand an issue, verified resolution rate and usability feedback. These are proposed product measures rather than measured customer outcomes.
 
 [Product design](../PRODUCT-CASE-STUDY.md) · [Portfolio](../README.md)
+
+## Additional product case study
+
+[ClearCheckout — E-commerce product discovery and strategy](../case-studies/clearcheckout/README.md) demonstrates source-based discovery, prioritization, requirements, an interactive prototype and measurement planning through a separate research exercise.
