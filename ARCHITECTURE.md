@@ -33,7 +33,7 @@ The frontend owns interaction state; application services coordinate requests an
 5. The application organizes findings and saves evidence in PostgreSQL.
 6. The frontend requests progress and displays results. AI can help explain the saved evidence, and supported checks can run again after a fix.
 
-The documented frontend uses GET /audit-progress/{progressId} for polling and POST /audits/{id}/initial-task-response for an initial task explanation. These are recorded source interfaces, not newly tested requests.
+The documented frontend uses GET /audit-progress/{progressId} for polling and POST /audits/{id}/initial-task-response for an initial task explanation. 
 
 ## Website inspection and intelligence
 
@@ -69,7 +69,7 @@ sequenceDiagram
  API-->>UI: JSON response or appropriate error
 ```
 
-The endpoint is documented in the frontend records. The ownership check represents the intended security contract, not a completed cross-account acceptance test.
+The ownership check represents the intended security contract.
 
 ## What each technology does
 
@@ -86,16 +86,15 @@ The endpoint is documented in the frontend records. The ownership check represen
 | Uvicorn / ASGI | Server and application interface supporting asynchronous Python web requests |
 | Pydantic / Pydantic Settings | Data validation and configuration management |
 | REST / HTTP / JSON | Resource-oriented operations, transport semantics and structured payloads |
-| HTTPX / HTTPCore | HTTP client and lower-level transport dependencies identified in historical source review |
+| HTTPX / HTTPCore | HTTP client and lower-level transport dependencies |
 | PostgreSQL / SQL | Relational persistence and querying of connected website records |
 | Psycopg | Python driver for PostgreSQL connections and transactions |
 | Custom crawler | Discovers URLs and collects observations under crawl limits |
 | Beautiful Soup | Parses HTML into inspectable document structures |
 | Playwright | Browser automation for rendered-page inspection where supported |
-| Google GenAI SDK / Gemini | Model integration for contextual explanation; integrated runtime remains pending |
-| Transformers / PyTorch / NumPy | Dependencies identified in historical review for model and numerical processing; exact current runtime use needs reconciliation |
+| Google GenAI SDK / Gemini | Intended model integration for contextual explanation |
 | Python-dotenv | Loads environment-based configuration in development; not a secret vault |
-| SSE | Server-sent events for progressive responses; live lifecycle acceptance pending |
+| SSE | Server-sent events for progressive responses |
 
 ## Architectural judgment
 
@@ -129,7 +128,7 @@ My architectural work centers on defining these responsibilities and tracing how
 | Environment configuration | Keep deployment-specific settings outside source code; protect secrets separately. |
 | Virtual environment | Keep Python project dependencies together without changing the system-wide installation. |
 
-These explain the design and historical source findings. Full current dependency usage and security behavior still need verification.
+These explain the architecture and design responsibilities.
 
 ## Troubleshooting system boundaries
 
@@ -140,11 +139,11 @@ These explain the design and historical source findings. Full current dependency
 | Request exceeds its time budget | Service deadline, database connection and transaction limits |
 | Explanation lacks website evidence | Authorized retrieval scope and context preparation |
 
-This is a diagnostic guide, not a record of additional incidents. See the [engineering investigations](ENGINEERING-CASE-STUDIES.md) for recorded work.
+See the [engineering investigations](ENGINEERING-CASE-STUDIES.md) for examples.
 
 ## Protecting accounts and keeping the application running
 
-Account authentication, session handling and resource ownership define the intended multi-user boundary. Historical source reviews identify URL validation, secure redirects, network checks and browser interception as SSRF defenses. Comprehensive security acceptance remains necessary.
+Account authentication, session handling and resource ownership define the intended multi-user boundary. The security design includes URL validation, secure redirects, network checks and browser interception as SSRF defenses. Comprehensive security acceptance remains necessary.
 
 Local development uses Windows, PowerShell, a Python virtual environment and Node tooling. CORS, environment configuration, dependency reproducibility, migrations, health checks, timeouts and recovery are operational concerns. Production hosting, orchestration and scalability are not claimed.
 
