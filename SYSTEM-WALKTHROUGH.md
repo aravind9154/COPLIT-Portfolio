@@ -1,6 +1,6 @@
 # COPLIT system walkthrough
 
-> **Scope:** Public engineering documentation of an independent product in active development. This is a logical walkthrough based on recorded architecture and project work, not proof that every path has passed live end-to-end testing. The implementation repository remains private.
+COPLIT is a software product in development. This walkthrough describes its logical architecture.
 
 ## The product problem
 
@@ -45,7 +45,7 @@ The product aims to group related issues and explain which actions deserve atten
 
 ### 5. Guide, recheck, and retain history
 
-A user makes a change to their own website. For supported finding types, deterministic verification re-inspects the relevant condition rather than trusting a user assertion or an AI-generated answer. The application can record verification events and continue to the next outstanding finding. Historical local audit #58 recorded two supported findings verified fixed; that is not a universal verification guarantee.
+A user makes a change to their own website. For supported finding types, deterministic verification re-inspects the relevant condition rather than trusting a user assertion or an AI-generated answer. The application can record verification events and continue to the next outstanding finding. I demonstrated two supported corrections in local development.
 
 ## How the layers interact
 
@@ -88,7 +88,7 @@ A useful investigation starts by locating the boundary where the expected contra
 
 ## What has and has not been demonstrated
 
-Recorded development evidence includes P11 offline checks (6/6 syntax, 31/31 mocked behavior and 9/9 source-contract checks) and a historical local verification workflow. Those checks do **not** establish production uptime, universal issue accuracy, real-world customer outcomes or complete live runtime acceptance.
+I evaluated reliability through simulated checks and source inspection, and demonstrated supported website correction locally. Full integrated runtime behavior remains a separate evaluation.
 
 For more detail, see [Architecture](ARCHITECTURE.md), [Engineering case studies](ENGINEERING-CASE-STUDIES.md), and [Validation and limitations](VALIDATION-AND-LIMITATIONS.md).
 
